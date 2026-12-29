@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+  </head>
+  <body>
+    <h1 align="center">Student Registration Form</h1>
+    <hr />
+    <form action="text">
+      <label for="text">Full name:</label>
+      <input
+        type="text"
+        name="text"
+        id="text"
+        placeholder="Enter your full name"
+      />
+      <br /><br />
+      <label for="text">Email:</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="Enter your email"
+        required
+      />
+      <br /><br />
+      <label for="text">Password:</label>
+      <input type="pass" name="pass" id="pass" placeholder="Enter password" required />
+      <br /><br />
+      <label for="gender">Gender:</label>
+
+      <label for="gender">Male</label>
+      <input type="radio" name="gender" id="male" />
+
+      <label for="gender">Female</label>
+      <input type="radio" name="gender" id="female" />
+
+      <label for="gender">Others</label>
+      <input type="radio" name="gender" id="Others" />
+      <br /><br />
+
+      <label for="text">Course:</label>
+      <select name="Course" id="Course" required>
+        <option value="select course">select course</option>
+        <option value="course1">course1</option>
+        <option value="course2">course2</option>
+        <option value="course3">course3</option>
+      </select>
+      <br /><br />
+
+      <label for="contact">contact:</label>
+      <input
+        type="number"
+        name="contact"
+        id="contact"
+        placeholder="Enter your contact"
+        required
+      />
+      <br /><br />
+
+      <label for="Address">Address:</label><br />
+      <textarea name="Address" id="Address">Enter your Address</textarea>
+      <br /><br />
+
+      <button>Register</button>
+      <button>Clear</button>
+      <hr />
+
+      <p align="center">&copy; 2025 Student Registration Portal</p>
+
+    </form>
+  </body>
+</html>
